@@ -72,7 +72,6 @@ const Navbar = memo(() => {
             <a href="#about" className="body-small font-normal hover:underline">About Us</a>
             <a href="#services" className="body-small font-normal hover:underline">Our Services</a>
             <a href="#campaigns" className="body-small font-normal hover:underline">Campaigns</a>
-            <a href="#creators" className="body-small font-normal hover:underline">Creators</a>
             <a href="#clients" className="body-small font-normal hover:underline">Clients</a>
 
             <button 
@@ -119,7 +118,6 @@ const Navbar = memo(() => {
             <a href="#about" className="body-large hover:text-yellow-400 px-4 py-3 rounded-lg transition-colors font-semibold hover:bg-yellow-50 active:bg-yellow-100">About Us</a>
             <a href="#services" className="body-large hover:text-yellow-400 px-4 py-3 rounded-lg transition-colors font-semibold hover:bg-yellow-50 active:bg-yellow-100">Our Services</a>
             <a href="#campaigns" className="body-large hover:text-yellow-400 px-4 py-3 rounded-lg transition-colors font-semibold hover:bg-yellow-50 active:bg-yellow-100">Campaigns</a>
-            <a href="#creators" className="body-large hover:text-yellow-400 px-4 py-3 rounded-lg transition-colors font-semibold hover:bg-yellow-50 active:bg-yellow-100">Creators</a>
             <a href="#clients" className="body-large hover:text-yellow-400 px-4 py-3 rounded-lg transition-colors font-semibold hover:bg-yellow-50 active:bg-yellow-100">Clients</a>
           </nav>
 

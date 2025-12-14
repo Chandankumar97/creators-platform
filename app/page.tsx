@@ -33,32 +33,11 @@ export default function CreatorsSection() {
   const [campaigns, setCampaigns] = useState(0);
   const [creators, setCreators] = useState(0);
   const [roi, setRoi] = useState(0);
-  const [hoveredIdx, setHoveredIdx] = useState<number | null>(null);
   const [showForm, setShowForm] = useState(false);
 
   // Memoized handlers
   const handleFormOpen = useCallback(() => setShowForm(true), []);
   const handleFormClose = useCallback(() => setShowForm(false), []);
-  const handleHoverEnter = useCallback((idx: number) => setHoveredIdx(idx), []);
-  const handleHoverLeave = useCallback(() => setHoveredIdx(null), []);
-
-
-  const creatorsDetails = [
-    {
-      name: "Chandan Kumar",
-      image: "/images/image3creator.png",
-      bgColor: "#8446E7",
-      hoverBg: "/images/image2hover.png",
-    },
-    {
-      name: "Yadav sab",
-      image: "/images/image4creator.png",
-      bgColor: "#DD5A37",
-      hoverBg: "/images/hoverImage.png",
-    },
-   
-    
-  ];
 
 
   const clientsDetails = [
@@ -681,13 +660,9 @@ export default function CreatorsSection() {
         </section>
       </ScrollAnimation>
 
- 
-       {/* Join Creator Family Section */}
        <ScrollAnimation>
          <section className="w-full py-12 px-4 bg-black overflow-hidden mt-16">
            <div className="max-w-7xl mx-auto">
-             {/* Header */}
-           
 
              {/* Our Clients Section */}
              <div id="clients">
