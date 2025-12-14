@@ -43,6 +43,22 @@ export default function CreatorsSection() {
   const handleHoverLeave = useCallback(() => setHoveredIdx(null), []);
 
 
+  const creatorsDetails = [
+    {
+      name: "Chandan Kumar",
+      image: "/images/image3creator.png",
+      bgColor: "#8446E7",
+      hoverBg: "/images/image2hover.png",
+    },
+    {
+      name: "Yadav sab",
+      image: "/images/image4creator.png",
+      bgColor: "#DD5A37",
+      hoverBg: "/images/hoverImage.png",
+    },
+   
+    
+  ];
 
 
   const clientsDetails = [
